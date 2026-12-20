@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universidad de las Fuerzas Armadas ESPE — Excelencia Académica e Investigación</title>
+  <meta name="description" content="Portal oficial recreado de la Universidad de las Fuerzas Armadas ESPE. Carreras de grado, posgrado, investigación e innovación en Sangolquí, Latacunga y Santo Domingo." />
+  <link rel="icon" type="image/png" href="https://www.espe.edu.ec/wp-content/uploads/2026/03/cropped-Escudo-32x32.png" />
+  <link rel="preconnect" href="https://www.youtube.com" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Early image fallback helper so broken network loads render cleanly without broken icons
+    window.__espeImgFallback = function (img, mode) {
+      if (!img || img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = '1';
+      if (mode === 'logo') {
+        img.style.display = 'none';
+        var fallback = img.nextElementSibling;
+        if (fallback && fallback.classList.contains('logo-svg-fallback')) {
+          fallback.style.display = 'inline-flex';
+        }
+        return;
+      }
+      if (mode === 'avatar') {
+        img.style.display = 'none';
+        var initials = img.nextElementSibling;
+        if (initials && initials.classList.contains('avatar-fallback')) {
+          initials.style.display = 'flex';
+        }
+        return;
+      }
+      img.classList.add('img-broken');
+      img.style.opacity = '0';
+    };
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip_content">Saltar al contenido principal</a>
+
+  <!-- =========================================================
+       TWO-TIER HEADER
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <!-- Tier 1: Green Utility Bar -->
+    <div class="top-bar">
+      <div class="container top-bar__inner">
+        <nav class="top-bar__links" aria-label="Accesos rápidos institucionales">
+          <a href="#academic-search" data-i18n="util_admission">ADMISIÓN</a>
+          <a href="#oferta-academica" data-i18n="util_library">BIBLIOTECA</a>
+          <a href="#impact-band" data-i18n="util_miespe">MI ESPE</a>
+          <a href="#alumni" data-i18n="util_alumni">ALUMNI</a>
+          <a href="#noticias" data-i18n="util_media">MEDIOS</a>
+        </nav>
+
+        <div class="top-bar__actions">
+          <a href="#academic-search" class="btn-postula" data-i18n="util_apply">Postula Ahora</a>
+
+          <div class="top-bar__socials" aria-label="Redes sociales oficiales">
+            <a href="https://www.facebook.com/ESPE.U" target="_blank" rel="noopener noreferrer" aria-label="Facebook ESPE">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 9H16V6h-2.5C11.6 6 10 7.6 10 9.5V11H8v3h2v7h3v-7h2.4l.6-3H13V9.5c0-.3.2-.5.5-.5z"/></svg>
+            </a>
+            <a href="https://x.com/ESPEU" target="_blank" rel="noopener noreferrer" aria-label="X ESPE">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/espe.u" target="_blank" rel="noopener noreferrer" aria-label="Instagram ESPE">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/user/ESPEU" target="_blank" rel="noopener noreferrer" aria-label="YouTube ESPE">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.9 2.9 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.9 2.9 0 0 0-2 2A30.5 30.5 0 0 0 2 12a30.5 30.5 0 0 0 .4 4.8 2.9 2.9 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.9 2.9 0 0 0 2-2A30.5 30.5 0 0 0 22 12a30.5 30.5 0 0 0-.4-4.8zM10 15.2V8.8l5.5 3.2-5.5 3.2z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/school/espe-ecuador" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn ESPE">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@espe.u" target="_blank" rel="noopener noreferrer" aria-label="TikTok ESPE">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+            </a>
+          </div>
+
+          <div class="lang-toggle" role="group" aria-label="Selector de idioma">
+            <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Translucent Main Nav Bar -->
+    <div class="main-nav-bar">
+      <div class="container main-nav__inner">
+        <a href="#top" class="brand-logo" aria-label="Inicio ESPE">
+          <img
+            src="https://www.espe.edu.ec/wp-content/uploads/2026/04/Espe.png"
+            alt="Logo Universidad de las Fuerzas Armadas ESPE"
+            class="brand-logo__img"
+            onerror="window.__espeImgFallback(this, 'logo')"
+          />
+          <span class="logo-svg-fallback" style="display: none;">
+            <svg viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+              <path d="M24 3L6 10v13c0 11.4 7.7 21.7 18 24 10.3-2.3 18-12.6 18-24V10L24 3z" fill="#00723D"/>
+              <path d="M24 7L10 12.5v10.5c0 9 6 17.2 14 19.3 8-2.1 14-10.3 14-19.3V12.5L24 7z" fill="#FFFFFF" opacity="0.16"/>
+              <path d="M16 17h16v3H19v4h11v3H19v5h13v3H16V17z" fill="#FFFFFF"/>
+            </svg>
+            <span class="logo-svg-fallback__text">
+              <strong>ESPE</strong>
+              <small>Universidad de las Fuerzas Armadas</small>
+            </span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Navegación principal">
+          <ul class="primary-nav__list">
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_uni">
+                La Universidad
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#hero" data-i18n="sub_history">Historia y Misión</a></li>
+                <li><a href="#hero" data-i18n="sub_authorities">Autoridades</a></li>
+                <li><a href="#hero" data-i18n="sub_campuses">Sedes y Campus</a></li>
+                <li><a href="#acreditaciones" data-i18n="sub_accreditation">Acreditación Institucional</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_academic">
+                Oferta Académica
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#academic-search" data-i18n="sub_undergrad">Carreras de Grado</a></li>
+                <li><a href="#oferta-academica" data-i18n="sub_postgrad">Programas de Posgrado</a></li>
+                <li><a href="#oferta-academica" data-i18n="sub_phd">Doctorados</a></li>
+                <li><a href="#oferta-academica" data-i18n="sub_dual">Formación Dual</a></li>
+                <li><a href="#oferta-academica" data-i18n="sub_languages">Portal de Idiomas</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_research">
+                Investigación e Innovación
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#investigacion" data-i18n="sub_res_portal">Portal de Investigación</a></li>
+                <li><a href="#investigacion" data-i18n="sub_res_groups">Grupos de Investigación</a></li>
+                <li><a href="#investigacion" data-i18n="sub_res_projects">Proyectos de Investigación</a></li>
+                <li><a href="#investigacion" data-i18n="sub_journals">Revistas Científicas</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_outreach">
+                Vinculación
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#eventos" data-i18n="sub_society">Vinculación con la Sociedad</a></li>
+                <li><a href="#oferta-academica" data-i18n="sub_continuing">Educación Continua</a></li>
+                <li><a href="#alumni" data-i18n="sub_internships">Prácticas Preprofesionales</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_life">
+                Vida Universitaria
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#noticias" data-i18n="sub_wellness">Bienestar Estudiantil</a></li>
+                <li><a href="#eventos" data-i18n="sub_culture">Cultura y Deportes</a></li>
+                <li><a href="#alumni" data-i18n="sub_alumni_net">Red Alumni ESPE</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_transparency">
+                Transparencia y Normativa
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a href="#footer" data-i18n="sub_lotaip">Transparencia LOTAIP</a></li>
+                <li><a href="#footer" data-i18n="sub_accountability">Rendición de Cuentas</a></li>
+                <li><a href="#footer" data-i18n="sub_regulations">Reglamentos y Estatutos</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-link" aria-expanded="false" data-i18n="nav_contacts">
+                Contactos
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+              </button>
+              <ul class="dropdown-menu dropdown-menu--right">
+                <li><a href="#footer" data-i18n="sub_directory">Directorio Institucional</a></li>
+                <li><a href="#footer" data-i18n="sub_support">Mesa de Ayuda</a></li>
+                <li><a href="#footer" data-i18n="sub_suggestions">Buzón de Sugerencias</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="main-nav__controls">
+          <button type="button" class="icon-btn search-trigger" id="open-site-search" aria-label="Buscar en el sitio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </button>
+
+          <button type="button" class="icon-btn mobile-menu-trigger" id="open-mobile-drawer" aria-label="Abrir menú móvil" aria-controls="mobile-drawer" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menú móvil" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <span class="mobile-drawer__title">Menú ESPE</span>
+      <button type="button" class="icon-btn" id="close-mobile-drawer" aria-label="Cerrar menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav" id="mobile-drawer-nav"></nav>
+    <div class="mobile-drawer__footer">
+      <a href="#academic-search" class="btn btn-primary btn-block mobile-nav-close" data-i18n="util_apply">Postula Ahora</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. FULL-WIDTH HERO SHOWCASE
+         ========================================================= -->
+    <section class="hero" id="hero" aria-label="Campus de la ESPE">
+      <div class="hero__slides" id="hero-slides">
+        <!-- Slide 1: Matriz Sangolquí -->
+        <article class="hero__slide is-active" data-slide-index="0" data-campus="Campus Matriz Sangolquí">
+          <div class="hero__bg hero__bg--sangolqui">
+            <img
+              src="https://www.espe.edu.ec/wp-content/uploads/2026/04/MATRIZ-SANGOLQUI-1.jpg"
+              alt="Campus Matriz Sangolquí de la Universidad de las Fuerzas Armadas ESPE"
+              onerror="window.__espeImgFallback(this)"
+            />
+          </div>
+          <div class="hero__scrim"></div>
+          <div class="container hero__content">
+            <div class="hero__glass-card">
+              <span class="hero__tag" data-i18n="hero_tag_1">Campus Principal</span>
+              <h2 class="hero__title">Matriz Sangolquí</h2>
+              <p class="hero__desc" data-i18n="hero_desc_1">Sede central ubicada en el Valle de los Chillos, epicentro de la formación científica, tecnológica y militar del Ecuador.</p>
+              <div class="hero__card-actions">
+                <button type="button" class="btn-glass-primary" data-open-campus="sangolqui">
+                  <span data-i18n="hero_explore">Explorar sede</span> <span aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="btn-glass-secondary" data-open-tour="Matriz Sangolquí">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                  <span data-i18n="hero_tour">Tour virtual 360º</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2: Sede Latacunga -->
+        <article class="hero__slide" data-slide-index="1" data-campus="Campus Latacunga">
+          <div class="hero__bg hero__bg--latacunga">
+            <img
+              src="https://www.espe.edu.ec/wp-content/uploads/2026/04/Mecatronica-Latacunga-2-1024x768.jpeg"
+              alt="Laboratorios de Mecatrónica en Sede Latacunga ESPE"
+              onerror="window.__espeImgFallback(this)"
+            />
+          </div>
+          <div class="hero__scrim"></div>
+          <div class="container hero__content">
+            <div class="hero__glass-card">
+              <span class="hero__tag" data-i18n="hero_tag_2">Centro Tecnológico</span>
+              <h2 class="hero__title">Sede Latacunga</h2>
+              <p class="hero__desc" data-i18n="hero_desc_2">Referente nacional en Mecatrónica, Automotriz, Petroquímica, Software y Logística en la provincia de Cotopaxi.</p>
+              <div class="hero__card-actions">
+                <button type="button" class="btn-glass-primary" data-open-campus="latacunga">
+                  <span data-i18n="hero_explore">Explorar sede</span> <span aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="btn-glass-secondary" data-open-tour="Sede Latacunga">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                  <span data-i18n="hero_tour">Tour virtual 360º</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3: Sede Santo Domingo -->
+        <article class="hero__slide" data-slide-index="2" data-campus="Campus Santo Domingo">
+          <div class="hero__bg hero__bg--santodomingo">
+            <img
+              src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260224143125_0062_D-1024x576.jpg"
+              alt="Vista aérea de la Sede Santo Domingo de los Tsáchilas ESPE"
+              onerror="window.__espeImgFallback(this)"
+            />
+          </div>
+          <div class="hero__scrim"></div>
+          <div class="container hero__content">
+            <div class="hero__glass-card">
+              <span class="hero__tag" data-i18n="hero_tag_3">Campus Sostenible</span>
+              <h2 class="hero__title">Sede Santo Domingo</h2>
+              <p class="hero__desc" data-i18n="hero_desc_3">Impulsando la Biotecnología, Agropecuaria e Ingeniería en Tecnologías de la Información en el corazón productivo del país.</p>
+              <div class="hero__card-actions">
+                <button type="button" class="btn-glass-primary" data-open-campus="santodomingo">
+                  <span data-i18n="hero_explore">Explorar sede</span> <span aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="btn-glass-secondary" data-open-tour="Sede Santo Domingo">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                  <span data-i18n="hero_tour">Tour virtual 360º</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Hero Controls -->
+      <button type="button" class="hero__arrow hero__arrow--prev" id="hero-prev" aria-label="Sede anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+      </button>
+      <button type="button" class="hero__arrow hero__arrow--next" id="hero-next" aria-label="Siguiente sede">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+      </button>
+
+      <div class="hero__bottom-controls">
+        <div class="hero__dots" role="tablist" aria-label="Selector de sedes">
+          <button type="button" class="hero__dot is-active" data-slide="0" role="tab" aria-selected="true" aria-label="Matriz Sangolquí"></button>
+          <button type="button" class="hero__dot" data-slide="1" role="tab" aria-selected="false" aria-label="Sede Latacunga"></button>
+          <button type="button" class="hero__dot" data-slide="2" role="tab" aria-selected="false" aria-label="Sede Santo Domingo"></button>
+        </div>
+        <a href="#academic-search" class="hero__scroll-down" aria-label="Bajar al buscador académico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. TITLE & ACADEMIC SEARCH
+         ========================================================= -->
+    <section class="section academic-search-section" id="academic-search">
+      <div class="container">
+        <div class="academic-header">
+          <h1 class="main-headline">Universidad de las Fuerzas Armadas ESPE</h1>
+          <p class="academic-subtitle" data-i18n="search_subtitle">¿Qué quieres estudiar?</p>
+        </div>
+
+        <form class="career-search-form" id="career-search-form" aria-label="Buscador de carreras">
+          <div class="search-field">
+            <label for="filter-nivel" data-i18n="label_level">Nivel</label>
+            <select id="filter-nivel" name="nivel">
+              <option value="Grado">Grado</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="filter-tipo" data-i18n="label_type">Tipo</label>
+            <select id="filter-tipo" name="tipo">
+              <option value="">Todos los tipos</option>
+              <option value="Ingeniería">Ingeniería</option>
+              <option value="Licenciatura">Licenciatura</option>
+              <option value="Médico/a">Médico/a</option>
+              <option value="Tecnología">Tecnología</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="filter-modalidad" data-i18n="label_modality">Modalidad</label>
+            <select id="filter-modalidad" name="modalidad">
+              <option value="">Todas las modalidades</option>
+              <option value="Dual">Dual</option>
+              <option value="En Línea">En Línea</option>
+              <option value="Presencial">Presencial</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="filter-campus" data-i18n="label_campus">Campus</label>
+            <select id="filter-campus" name="campus">
+              <option value="">Todos los campus</option>
+              <option value="Campus Matriz Sangolquí">Campus Matriz Sangolquí</option>
+              <option value="Campus Latacunga">Campus Latacunga</option>
+              <option value="Campus Santo Domingo">Campus Santo Domingo</option>
+              <option value="IASA I">IASA I</option>
+              <option value="ESMA">ESMA</option>
+              <option value="ESMENA">ESMENA</option>
+              <option value="ESMIL">ESMIL</option>
+              <option value="ESSUNA">ESSUNA</option>
+              <option value="ETFA">ETFA</option>
+            </select>
+          </div>
+
+          <div class="search-submit">
+            <button type="submit" class="btn btn-primary btn-search" data-i18n="btn_search">Buscar</button>
+          </div>
+        </form>
+
+        <!-- Dynamic Career Results Panel -->
+        <div class="career-results-wrap" id="career-results-wrap" aria-live="polite">
+          <div class="career-results__toolbar">
+            <p class="career-results__count" id="career-results-count"></p>
+            <button type="button" class="btn-text-reset" id="reset-career-filters" hidden>Limpiar filtros</button>
+          </div>
+          <div class="career-results__grid" id="career-results-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. INVESTIGACIÓN E INNOVACIÓN
+         ========================================================= -->
+    <section class="section section--tinted" id="investigacion">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow" data-i18n="res_eyebrow">Ciencia y Tecnología</span>
+          <h2 class="section-title" data-i18n="res_title">Investigación e Innovación</h2>
+          <p class="section-lead" data-i18n="res_lead">Generamos conocimiento de alto impacto científico, defensa y transferencia tecnológica para el desarrollo sostenible del Ecuador.</p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zm0 7.5L5.2 6.5 12 3.4l6.8 3.1L12 9.5zM2 17l10 5 10-5v-2.2l-10 5-10-5V17zm0-5l10 5 10-5V9.8l-10 5-10-5V12z"/></svg>
+            </div>
+            <h3>Portal de investigación</h3>
+            <p>Accede a repositorios institucionales, producción científica indexada en Scopus y Web of Science, patentes y normativas del Vicerrectorado de Investigación.</p>
+            <a href="#investigacion" class="card-link" data-info-modal="portal">Explorar portal <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <h3>Grupos de investigación</h3>
+            <p>Más de 40 grupos multidisciplinarios especializados en inteligencia artificial, biotecnología, nanotecnología, energía renovable y seguridad y defensa.</p>
+            <a href="#investigacion" class="card-link" data-info-modal="grupos">Ver grupos activos <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.8 18.4L14 10.67V6.5l1.35-1.69c.26-.33.03-.81-.39-.81H9.04c-.42 0-.65.48-.39.81L10 6.5v4.17L4.2 18.4c-.49.66-.02 1.6.8 1.6h14c.82 0 1.29-.94.8-1.6z"/></svg>
+            </div>
+            <h3>Proyectos de investigación</h3>
+            <p>Iniciativas I+D+i financiadas con fondos nacionales e internacionales que vinculan laboratorios de última generación con sectores estratégicos.</p>
+            <a href="#investigacion" class="card-link" data-info-modal="proyectos">Conocer proyectos <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. CONOCE NUESTRA OFERTA ACADÉMICA + COLLAGE + VIDEO MODAL
+         ========================================================= -->
+    <section class="section oferta-section" id="oferta-academica">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow" data-i18n="offer_eyebrow">Formación Integral</span>
+          <h2 class="section-title" data-i18n="offer_title">Conoce nuestra Oferta académica</h2>
+        </div>
+
+        <nav class="pill-bar" aria-label="Categorías de oferta académica">
+          <a href="#academic-search" class="pill-link is-active" data-pill-filter="grado">Carreras de grado</a>
+          <a href="#oferta-academica" class="pill-link" data-pill-filter="posgrado">Programas de posgrado</a>
+          <a href="#oferta-academica" class="pill-link" data-pill-filter="doctorados">Doctorados</a>
+          <a href="#academic-search" class="pill-link" data-pill-filter="dual">Formación dual</a>
+          <a href="#oferta-academica" class="pill-link" data-pill-filter="continua">Educación continua</a>
+          <a href="#oferta-academica" class="pill-link" data-pill-filter="idiomas">Portal de idiomas</a>
+        </nav>
+
+        <div class="pill-detail-banner" id="pill-detail-banner" aria-live="polite">
+          <p id="pill-detail-text">Más de 47 carreras de tercer nivel acreditadas en ingeniería, ciencias de la vida, administración, educación y tecnología.</p>
+        </div>
+
+        <!-- 2-Row Slanted/Parallelogram Collage with Centered YouTube Play Button -->
+        <div class="collage-showcase">
+          <div class="collage-rows">
+            <div class="collage-row collage-row--top">
+              <figure class="slanted-tile">
+                <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260224083120_0001_D-1024x576.jpg" alt="Vista aérea campus ESPE" loading="lazy" onerror="window.__espeImgFallback(this)" />
+              </figure>
+              <figure class="slanted-tile">
+                <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260224144746_0100_D-1024x576.jpg" alt="Instalaciones académicas y laboratorios ESPE" loading="lazy" onerror="window.__espeImgFallback(this)" />
+              </figure>
+              <figure class="slanted-tile">
+                <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Estudiantes-1024x683.jpg" alt="Estudiantes universitarios ESPE" loading="lazy" onerror="window.__espeImgFallback(this)" />
+              </figure>
+            </div>
+            <div class="collage-row collage-row--bottom">
+              <figure class="slanted-tile">
+                <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260225121424_0230_D-1024x576.jpg" alt="Infraestructura deportiva y campus verde ESPE" loading="lazy" onerror="window.__espeImgFallback(this)" />
+              </figure>
+              <figure class="slanted-tile">
+                <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260227142550_0893_D-1-1024x576.jpg" alt="Complejo académico ESPE" loading="lazy" onerror="window.__espeImgFallback(this)" />
+              </figure>
+              <figure class="slanted-tile">
+                <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Calendario-Academico-1024x672.jpg" alt="Vida académica en aulas de la ESPE" loading="lazy" onerror="window.__espeImgFallback(this)" />
+              </figure>
+            </div>
+          </div>
+
+          <button type="button" class="collage-play-btn" id="open-video-modal" aria-label="Reproducir video institucional ESPE">
+            <span class="play-pulse" aria-hidden="true"></span>
+            <span class="play-circle">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="play-label" data-i18n="video_cta">Ver video institucional</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. HISTORIAS DE ÉXITO ALUMNI ESPE
+         ========================================================= -->
+    <section class="section alumni-section" id="alumni">
+      <div class="container">
+        <div class="section-heading section-heading--light">
+          <span class="section-eyebrow" data-i18n="alumni_eyebrow">Comunidad Global</span>
+          <h2 class="section-title" data-i18n="alumni_title">Historias de éxito Alumni ESPE</h2>
+          <p class="section-lead" data-i18n="alumni_lead">Egresados que lideran la transformación científica, empresarial y pública dentro y fuera del Ecuador.</p>
+        </div>
+
+        <div class="alumni-carousel" id="alumni-carousel">
+          <div class="alumni-track" id="alumni-track">
+            <article class="alumni-card is-active" data-alumni="0">
+              <div class="alumni-card__media">
+                <img
+                  src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Diego-Mendez-293x300.png"
+                  alt="Diego Méndez, Alumni ESPE"
+                  loading="lazy"
+                  onerror="window.__espeImgFallback(this, 'avatar')"
+                />
+                <span class="avatar-fallback" style="display:none;">DM</span>
+              </div>
+              <div class="alumni-card__body">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>La formación rigurosa en ingeniería y el acceso a laboratorios de investigación en la ESPE me dieron las herramientas para liderar proyectos de automatización industrial a nivel internacional.</blockquote>
+                <footer class="alumni-card__meta">
+                  <strong>Diego Méndez</strong>
+                  <span>Ingeniero en Mecatrónica · Director de Innovación Tecnológica</span>
+                </footer>
+              </div>
+            </article>
+
+            <article class="alumni-card" data-alumni="1">
+              <div class="alumni-card__media">
+                <img
+                  src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Jessenia-Lopez-300x300.png"
+                  alt="Jessenia López, Alumni ESPE"
+                  loading="lazy"
+                  onerror="window.__espeImgFallback(this, 'avatar')"
+                />
+                <span class="avatar-fallback" style="display:none;">JL</span>
+              </div>
+              <div class="alumni-card__body">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>Ser parte de los grupos de investigación en biotecnología abrió mi camino hacia estudios doctorales en Europa. La disciplina y excelencia de la ESPE marcan una diferencia real.</blockquote>
+                <footer class="alumni-card__meta">
+                  <strong>Jessenia López</strong>
+                  <span>Ingeniera en Biotecnología · Investigadora Científica</span>
+                </footer>
+              </div>
+            </article>
+
+            <article class="alumni-card" data-alumni="2">
+              <div class="alumni-card__media">
+                <img
+                  src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Alejando-Olmedo-300x300.png"
+                  alt="Alejandro Olmedo, Alumni ESPE"
+                  loading="lazy"
+                  onerror="window.__espeImgFallback(this, 'avatar')"
+                />
+                <span class="avatar-fallback" style="display:none;">AO</span>
+              </div>
+              <div class="alumni-card__body">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>En la ESPE aprendí a combinar el conocimiento técnico en sistemas y ciberseguridad con liderazgo ético. Hoy dirigimos soluciones digitales para toda Latinoamérica.</blockquote>
+                <footer class="alumni-card__meta">
+                  <strong>Alejandro Olmedo</strong>
+                  <span>Ingeniero en Sistemas e Informática · Arquitecto Cloud</span>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <div class="alumni-controls">
+            <button type="button" class="alumni-btn" id="alumni-prev" aria-label="Testimonio anterior">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <div class="alumni-dots" id="alumni-dots" role="tablist" aria-label="Seleccionar testimonio">
+              <button type="button" class="alumni-dot is-active" data-alumni-dot="0" aria-label="Diego Méndez"></button>
+              <button type="button" class="alumni-dot" data-alumni-dot="1" aria-label="Jessenia López"></button>
+              <button type="button" class="alumni-dot" data-alumni-dot="2" aria-label="Alejandro Olmedo"></button>
+            </div>
+            <button type="button" class="alumni-btn" id="alumni-next" aria-label="Siguiente testimonio">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. NOTICIAS
+         ========================================================= -->
+    <section class="section" id="noticias">
+      <div class="container">
+        <div class="section-heading section-heading--split">
+          <div>
+            <span class="section-eyebrow" data-i18n="news_eyebrow">Actualidad Institucional</span>
+            <h2 class="section-title" data-i18n="news_title">Noticias</h2>
+          </div>
+          <a href="#noticias" class="view-all-link" id="open-all-news" data-i18n="news_all">
+            Ver todas las noticias <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-card__media">
+              <img
+                src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Estudiantes-1024x683.jpg"
+                alt="Estudiantes en laboratorio de innovación ESPE"
+                loading="lazy"
+                onerror="window.__espeImgFallback(this)"
+              />
+              <span class="news-badge">Noticias</span>
+            </div>
+            <div class="news-card__body">
+              <time datetime="2026-04-12" class="news-date">12 de abril de 2026</time>
+              <h3>ESPE fortalece sus laboratorios de robótica e inteligencia artificial en Matriz Sangolquí</h3>
+              <p>Nuevos equipamientos de prototipado y cómputo de alto rendimiento ya están disponibles para estudiantes de grado y posgrado.</p>
+              <button type="button" class="card-link news-read-more" data-news-id="0">Leer nota completa <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img
+                src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Calendario-Academico-1024x672.jpg"
+                alt="Calendario académico y matrícula ESPE"
+                loading="lazy"
+                onerror="window.__espeImgFallback(this)"
+              />
+              <span class="news-badge">Noticias</span>
+            </div>
+            <div class="news-card__body">
+              <time datetime="2026-04-08" class="news-date">8 de abril de 2026</time>
+              <h3>Publicado el Calendario Académico oficial para el nuevo período ordinario 2026</h3>
+              <p>Consulta las fechas clave de postulación, nivelación, matrículas ordinarias, extraordinarias y cronograma de evaluaciones.</p>
+              <button type="button" class="card-link news-read-more" data-news-id="1">Leer nota completa <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img
+                src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260225121424_0230_D-1024x576.jpg"
+                alt="Campus ESPE en rankings internacionales"
+                loading="lazy"
+                onerror="window.__espeImgFallback(this)"
+              />
+              <span class="news-badge">Noticias</span>
+            </div>
+            <div class="news-card__body">
+              <time datetime="2026-04-02" class="news-date">2 de abril de 2026</time>
+              <h3>La ESPE se consolida en el Top 5 nacional en investigación e impacto científico</h3>
+              <p>El crecimiento sostenido en publicaciones indexadas y redes internacionales posiciona a la institución entre las referentes de la región.</p>
+              <button type="button" class="card-link news-read-more" data-news-id="2">Leer nota completa <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. EVENTOS
+         ========================================================= -->
+    <section class="section section--tinted" id="eventos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow" data-i18n="events_eyebrow">Agenda Universitaria</span>
+          <h2 class="section-title" data-i18n="events_title">Eventos</h2>
+        </div>
+
+        <form class="events-filter-bar" id="events-filter-form" aria-label="Filtrar eventos">
+          <div class="event-input-wrap">
+            <label for="event-search-input" class="sr-only">Buscar evento</label>
+            <input type="search" id="event-search-input" placeholder="Buscar por título o tema del evento..." autocomplete="off" />
+          </div>
+
+          <div class="event-select-wrap">
+            <label for="event-type-select" class="sr-only">Tipo de evento</label>
+            <select id="event-type-select">
+              <option value="">Tipo de evento (Todos)</option>
+              <option value="Congreso">Congreso</option>
+              <option value="Convocatoria">Convocatoria</option>
+              <option value="Encuentro">Encuentro</option>
+              <option value="Feria">Feria</option>
+              <option value="Seminario">Seminario</option>
+            </select>
+          </div>
+
+          <div class="event-select-wrap">
+            <label for="event-campus-select" class="sr-only">Sede del evento</label>
+            <select id="event-campus-select">
+              <option value="">Sede del evento (Todas)</option>
+              <option value="Matriz Sangolquí">Matriz Sangolquí</option>
+              <option value="Sede Latacunga">Sede Latacunga</option>
+              <option value="Sede Santo Domingo">Sede Santo Domingo</option>
+              <option value="Virtual / En Línea">Virtual / En Línea</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="events-grid" id="events-grid" aria-live="polite"></div>
+        <div class="events-empty" id="events-empty" hidden>
+          <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 16H5V8h14v11z"/></svg>
+          <p>No hay eventos próximos con los filtros elegidos.</p>
+          <button type="button" class="btn btn-outline-primary" id="reset-event-filters">Mostrar todos los eventos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. CERTIFICACIONES Y ACREDITACIONES (INFINITE MARQUEE)
+         ========================================================= -->
+    <section class="section accreditations-section" id="acreditaciones">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow" data-i18n="acc_eyebrow">Calidad Reconocida</span>
+          <h2 class="section-title" data-i18n="acc_title">Certificaciones y Acreditaciones</h2>
+          <p class="section-lead" data-i18n="acc_lead">Estándares internacionales que respaldan la excelencia académica, gestión de calidad y proyección global de nuestros graduados.</p>
+        </div>
+      </div>
+
+      <div class="marquee-viewport" aria-label="Carrusel de certificaciones y acreditaciones">
+        <div class="marquee-track" id="accreditation-marquee">
+          <!-- Populated cleanly with primary + duplicated items in HTML/JS for seamless infinite scroll -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. IMPACT COUNTERS BAND (3D PERSPECTIVE CANVAS GRID)
+         ========================================================= -->
+    <section class="impact-section" id="impact-band" aria-label="Indicadores de impacto ESPE">
+      <canvas id="impact-grid-canvas" aria-hidden="true"></canvas>
+      <div class="impact-overlay" aria-hidden="true"></div>
+
+      <div class="container impact-content">
+        <div class="section-heading section-heading--light">
+          <span class="section-eyebrow" data-i18n="imp_eyebrow">Trayectoria que Transforma</span>
+          <h2 class="section-title" data-i18n="imp_title">Impacto ESPE en Cifras</h2>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-stat">
+            <span class="impact-number" data-target="47" data-prefix="" data-suffix="">0</span>
+            <span class="impact-label" data-i18n="imp_1">Carreras de grado</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number" data-target="33" data-prefix="" data-suffix="K+">0</span>
+            <span class="impact-label" data-i18n="imp_2">Estudiantes activos</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number" data-target="100" data-prefix="" data-suffix="+">0</span>
+            <span class="impact-label" data-i18n="imp_3">Años de trayectoria</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number" data-target="5" data-prefix="Top " data-suffix="">Top 0</span>
+            <span class="impact-label" data-i18n="imp_4">Investigación Ecuador</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. FOOTER (5-COLUMN TEXTURED DARK GREEN)
+       ========================================================= -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Vertical White Logo & Institutional Contact -->
+        <div class="footer-col footer-col--brand">
+          <img
+            src="https://www.espe.edu.ec/wp-content/uploads/2026/01/ESPE-Vertical-Blanco@2x-1.png"
+            alt="Escudo y logo vertical blanco ESPE"
+            class="footer-logo"
+            loading="lazy"
+            onerror="window.__espeImgFallback(this, 'logo')"
+          />
+          <span class="logo-svg-fallback logo-svg-fallback--footer" style="display:none;">
+            <svg viewBox="0 0 64 64" width="54" height="54" aria-hidden="true">
+              <path d="M32 4L10 13v17c0 14.5 9.4 27.6 22 30.6C44.6 57.6 54 44.5 54 30V13L32 4z" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF" stroke-width="2.5"/>
+              <path d="M22 21h20v4H26v5h14v4H26v6h16v4H22V21z" fill="#FFFFFF"/>
+            </svg>
+            <span class="logo-svg-fallback__text">
+              <strong>ESPE</strong>
+              <small>Universidad de las Fuerzas Armadas</small>
+            </span>
+          </span>
+          <p class="footer-address">
+            Av. General Rumiñahui s/n y Ambato<br />
+            Sangolquí - Ecuador · Código Postal 171103<br />
+            Teléfono: (02) 3989-400
+          </p>
+        </div>
+
+        <!-- Col 2: RECURSOS -->
+        <div class="footer-col">
+          <h4>RECURSOS</h4>
+          <ul>
+            <li><a href="#academic-search">Admisión y Nivelación</a></li>
+            <li><a href="#oferta-academica">Biblioteca Virtual</a></li>
+            <li><a href="#investigacion">Repositorio Digital</a></li>
+            <li><a href="#noticias">Calendario Académico</a></li>
+            <li><a href="#impact-band">Portal Mi ESPE</a></li>
+            <li><a href="#footer">Correo Institucional</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: SEDES -->
+        <div class="footer-col">
+          <h4>SEDES</h4>
+          <ul>
+            <li><a href="#hero" data-jump-slide="0">Matriz Sangolquí</a></li>
+            <li><a href="#hero" data-jump-slide="1">Sede Latacunga</a></li>
+            <li><a href="#hero" data-jump-slide="2">Sede Santo Domingo</a></li>
+            <li><a href="#academic-search">Campus IASA I</a></li>
+            <li><a href="#academic-search">Centros de Apoyo</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: OFERTA ACADÉMICA -->
+        <div class="footer-col">
+          <h4>OFERTA ACADÉMICA</h4>
+          <ul>
+            <li><a href="#academic-search">Carreras de Grado</a></li>
+            <li><a href="#oferta-academica">Maestrías y Posgrados</a></li>
+            <li><a href="#oferta-academica">Doctorados PhD</a></li>
+            <li><a href="#oferta-academica">Formación Dual</a></li>
+            <li><a href="#oferta-academica">Educación Continua</a></li>
+            <li><a href="#oferta-academica">Instituto de Idiomas</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: ENLACES EXTERNOS -->
+        <div class="footer-col">
+          <h4>ENLACES EXTERNOS</h4>
+          <ul>
+            <li><a href="https://www.educacionsuperior.gob.ec/" target="_blank" rel="noopener noreferrer">SENESCYT</a></li>
+            <li><a href="https://www.ces.gob.ec/" target="_blank" rel="noopener noreferrer">Consejo de Educación Superior</a></li>
+            <li><a href="https://www.caces.gob.ec/" target="_blank" rel="noopener noreferrer">CACES</a></li>
+            <li><a href="https://www.defensa.gob.ec/" target="_blank" rel="noopener noreferrer">Ministerio de Defensa</a></li>
+            <li><a href="#footer">Transparencia LOTAIP</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__left">
+          <p class="footer-copy">© 2026 Universidad de las Fuerzas Armadas ESPE. Todos los derechos reservados.</p>
+          <div class="footer-legal">
+            <a href="#footer" id="open-privacy-link">Política de Privacidad</a>
+            <a href="#footer" data-info-modal="terminos">Términos de Uso</a>
+            <a href="#footer" data-info-modal="mapa">Mapa del Sitio</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom__right">
+          <button type="button" class="btn-sugerencias" id="open-suggestions-modal">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-7 9h-2V5h2v6zm0 4h-2v-2h2v2z"/></svg>
+            Sugerencias
+          </button>
+
+          <div class="footer-socials" aria-label="Redes sociales en pie de página">
+            <a href="https://www.facebook.com/ESPE.U" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://x.com/ESPEU" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+            <a href="https://www.instagram.com/espe.u" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+            <a href="https://www.youtube.com/user/ESPEU" target="_blank" rel="noopener noreferrer" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       12. FLOATING OVERLAYS
+       ========================================================= -->
+
+  <!-- A. Readabler Accessibility Widget (Bottom-Left) -->
+  <div class="readabler-widget" id="readabler-widget">
+    <button type="button" class="readabler-trigger" id="readabler-trigger" aria-expanded="false" aria-controls="readabler-panel" aria-label="Herramientas de accesibilidad">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
+      <span class="readabler-trigger__tip">Accesibilidad</span>
+    </button>
+
+    <div class="readabler-panel" id="readabler-panel" role="dialog" aria-label="Opciones de accesibilidad Readabler" hidden>
+      <div class="readabler-panel__head">
+        <strong>Accesibilidad Readabler</strong>
+        <button type="button" class="icon-btn-sm" id="close-readabler" aria-label="Cerrar panel de accesibilidad">✕</button>
+      </div>
+      <div class="readabler-panel__body">
+        <div class="a11y-scale-row">
+          <span>Tamaño de texto</span>
+          <div class="a11y-scale-btns">
+            <button type="button" id="a11y-font-dec" aria-label="Reducir tamaño de texto">A-</button>
+            <span id="a11y-font-label">100%</span>
+            <button type="button" id="a11y-font-inc" aria-label="Aumentar tamaño de texto">A+</button>
+          </div>
+        </div>
+        <button type="button" class="a11y-toggle-btn" id="a11y-contrast" aria-pressed="false">
+          <span>Alto Contraste</span>
+          <span class="a11y-pill-state">OFF</span>
+        </button>
+        <button type="button" class="a11y-toggle-btn" id="a11y-grayscale" aria-pressed="false">
+          <span>Escala de Grises</span>
+          <span class="a11y-pill-state">OFF</span>
+        </button>
+        <button type="button" class="a11y-toggle-btn" id="a11y-readable-font" aria-pressed="false">
+          <span>Fuente Legible / Dislexia</span>
+          <span class="a11y-pill-state">OFF</span>
+        </button>
+        <button type="button" class="a11y-toggle-btn" id="a11y-highlight-links" aria-pressed="false">
+          <span>Resaltar Enlaces</span>
+          <span class="a11y-pill-state">OFF</span>
+        </button>
+        <button type="button" class="a11y-reset-btn" id="a11y-reset">Restablecer valores</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- B. Asistente ESPE Glassmorphism Chatbot (Bottom-Right) -->
+  <div class="chatbot-widget" id="chatbot-widget">
+    <div class="chatbot-window" id="chatbot-window" role="dialog" aria-label="Asistente Virtual ESPE" hidden>
+      <div class="chatbot-head">
+        <div class="chatbot-head__info">
+          <span class="chatbot-avatar" aria-hidden="true">E</span>
+          <div>
+            <strong>Asistente ESPE</strong>
+            <small><span class="status-dot"></span> En línea · Orientación 24/7</small>
+          </div>
+        </div>
+        <button type="button" class="icon-btn-sm icon-btn-sm--light" id="close-chatbot" aria-label="Cerrar Asistente ESPE">✕</button>
+      </div>
+
+      <div class="chatbot-messages" id="chatbot-messages" aria-live="polite">
+        <div class="chat-msg chat-msg--bot">
+          <p>¡Hola! Soy el <strong>Asistente Virtual ESPE</strong>. ¿En qué puedo orientarte hoy sobre admisión, carreras, sedes o becas?</p>
+        </div>
+      </div>
+
+      <div class="chatbot-quick-chips" aria-label="Preguntas frecuentes">
+        <button type="button" class="chat-chip" data-chat-q="¿Cómo postulo a la ESPE?">Admisión 2026</button>
+        <button type="button" class="chat-chip" data-chat-q="¿Qué carreras tiene la Matriz Sangolquí?">Carreras</button>
+        <button type="button" class="chat-chip" data-chat-q="¿Dónde están ubicadas las sedes?">Sedes</button>
+        <button type="button" class="chat-chip" data-chat-q="¿Cómo accedo a becas o ayudas económicas?">Becas</button>
+      </div>
+
+      <form class="chatbot-form" id="chatbot-form">
+        <label for="chatbot-input" class="sr-only">Escribe tu pregunta</label>
+        <input type="text" id="chatbot-input" placeholder="Escribe tu consulta aquí..." autocomplete="off" />
+        <button type="submit" aria-label="Enviar mensaje">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <button type="button" class="chatbot-launcher" id="chatbot-launcher" aria-expanded="false" aria-controls="chatbot-window" aria-label="Abrir Asistente ESPE">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-3 11H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+      <span>Asistente ESPE</span>
+    </button>
+  </div>
+
+  <!-- C. Complianz Cookie Consent Tab & Banner -->
+  <div class="complianz-wrap" id="complianz-wrap">
+    <button type="button" class="complianz-tab" id="complianz-tab" aria-expanded="false">
+      Gestionar consentimiento
+    </button>
+
+    <div class="complianz-banner" id="complianz-banner" role="dialog" aria-label="Preferencias de cookies Complianz" hidden>
+      <div class="complianz-banner__head">
+        <strong>Gestionar consentimiento de cookies</strong>
+        <button type="button" class="icon-btn-sm" id="complianz-close" aria-label="Cerrar banner de cookies">✕</button>
+      </div>
+      <p class="complianz-banner__desc">
+        Para ofrecer las mejores experiencias, utilizamos tecnologías como las cookies para almacenar y/o acceder a la información del dispositivo.
+      </p>
+      <div class="complianz-options" id="complianz-options" hidden>
+        <label class="cmplz-option">
+          <input type="checkbox" checked disabled />
+          <span><strong>Funcional (Siempre activo)</strong> — Necesario para el funcionamiento técnico del portal.</span>
+        </label>
+        <label class="cmplz-option">
+          <input type="checkbox" id="cmplz-stats" checked />
+          <span><strong>Estadísticas</strong> — Nos ayuda a medir el tráfico académico de forma anónima.</span>
+        </label>
+        <label class="cmplz-option">
+          <input type="checkbox" id="cmplz-marketing" />
+          <span><strong>Marketing y eventos</strong> — Personaliza avisos de ferias y convocatorias.</span>
+        </label>
+      </div>
+      <div class="complianz-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="cmplz-accept">Aceptar</button>
+        <button type="button" class="btn btn-outline-primary btn-sm" id="cmplz-deny">Denegar</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="cmplz-prefs-toggle">Ver preferencias</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODALS (YouTube Lightbox, Site Search, Info / Detail Modal)
+       ========================================================= -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <!-- Video Modal -->
+    <div class="modal-dialog modal-dialog--video" id="video-modal" role="dialog" aria-modal="true" aria-label="Video institucional ESPE" hidden>
+      <button type="button" class="modal-close modal-close--light" data-close-modal aria-label="Cerrar video">✕</button>
+      <div class="video-frame-wrap" id="video-frame-wrap"></div>
+      <div class="video-fallback-bar">
+        <span>¿No carga el reproductor?</span>
+        <a href="https://www.youtube.com/watch?v=mtgqapCyI-0" target="_blank" rel="noopener noreferrer">Ver directamente en YouTube ↗</a>
+      </div>
+    </div>
+
+    <!-- General Info / Career / News / Campus / Suggestions Modal -->
+    <div class="modal-dialog" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" hidden>
+      <div class="modal-head">
+        <h3 id="info-modal-title">Información Institucional</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Cerrar ventana">✕</button>
+      </div>
+      <div class="modal-body" id="info-modal-body"></div>
+    </div>
+
+    <!-- Site-wide Search Modal -->
+    <div class="modal-dialog modal-dialog--search" id="search-modal" role="dialog" aria-modal="true" aria-label="Buscador general ESPE" hidden>
+      <div class="modal-head">
+        <h3>Buscar en ESPE</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Cerrar buscador">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="global-search-form" class="global-search-form">
+          <label for="global-search-input" class="sr-only">Término de búsqueda</label>
+          <input type="search" id="global-search-input" placeholder="Ej. Mecatrónica, Latacunga, Congreso, Beca..." autocomplete="off" />
+          <button type="submit" class="btn btn-primary">Buscar</button>
+        </form>
+        <div class="global-search-results" id="global-search-results">
+          <p class="muted-hint">Escribe una carrera, campus, noticia o evento para buscar en todo el portal.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
