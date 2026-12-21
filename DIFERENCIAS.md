@@ -1,10 +1,6 @@
 # ¿En qué se diferencian a simple vista las dos versiones de la web ESPE?
 
-Guía visual pensada para comparar ambas páginas **lado a lado en el navegador** (pantalla de escritorio 1440×900), sin tecnicismos de código.
-
 La **Versión Completa** busca verse y sentirse lo más fiel posible a la página oficial real de la ESPE (`espe.edu.ec`), mientras que la **Versión Solo HTML y CSS** reinterpreta el mismo contenido con un estilo más espacioso, sencillo y construido sin programación adicional. Además, a simple vista se nota que la **Versión Completa es más compacta** (unos 5 115 px de alto) frente a la **Versión Solo HTML y CSS**, que es bastante más larga (unos 6 725 px, casi un tercio más de scroll).
-
----
 
 ## 1. Resumen rápido a simple vista
 
@@ -22,8 +18,6 @@ La **Versión Completa** busca verse y sentirse lo más fiel posible a la págin
 | **Franja de cifras (`47`, `33K+`, `100+`, `Top 5`)** | Franja **negra delgada** con cuadrícula 3D gris muy marcada y números **blancos** sueltos. | Franja **alta** con cuadrícula verde tenue y los 4 números en **verde neón dentro de tarjetas oscuras**. |
 | **Footer (pie de página)** | Fondo verde con **foto aérea en blanco y negro** detrás, logo sin caja y **6 redes sociales** (incluye TikTok). | Fondo verde liso/degradado **sin foto**, logo dentro de un recuadro con **dirección y teléfono PBX**, botón **`Sugerencias`** y **4 redes**. |
 | **Botones flotantes** | Círculo verde de accesibilidad (izquierda), píldora **`Atención, quejas y denuncias`** (centro al bajar), círculo verde de chat (derecha) y pestaña `Gestionar consentimiento` en la esquina derecha. | Píldora negra **`Readabler`** (izquierda), pestaña **`Gestionar consentimiento`** (centro) y píldora verde **`Asistente ESPE`** (derecha). No hay píldora de quejas. |
-
----
 
 ## 2. Recorrido visual sección por sección
 
@@ -82,12 +76,3 @@ La **Versión Completa** busca verse y sentirse lo más fiel posible a la págin
   - Abajo al centro: pestaña blanca **`Gestionar consentimiento`** con un ícono verde (ocupa el lugar donde en la otra versión aparece la píldora de quejas).
   - Abajo a la derecha: **píldora verde oscura** con el texto **`Asistente ESPE`** (muestra preguntas frecuentes desplegables).
 
----
-
-## 3. En resumen: ¿cómo distinguirlas en 5 segundos?
-
-- **Mira la portada (Hero)**: Si ves bordes de otros campus asomando a los lados y una tarjeta **blanca translúcida**, es la **Versión Completa**; si la foto llena todo el ancho con una tarjeta **negra** y 3 píldoras abajo, es **Solo HTML y CSS**.
-- **Mira el logo de arriba a la izquierda**: El logo horizontal oficial ESPE pertenece a la **Versión Completa**; el escudo verde con estrella junto a una foto chiquita del campus identifica a **Solo HTML y CSS**.
-- **Mira el collage y las fotos Alumni**: Fotos diagonales pegadas con botón rojo de YouTube y **4 tarjetas Alumni chuecas** = **Versión Completa**; fotos redondeadas inclinadas con espacios blancos y **3 tarjetas Alumni rectas con foto circular** = **Solo HTML y CSS**.
-- **Mira la franja de números y el footer**: Banda negra fina con números **blancos** y footer con **foto aérea de fondo** = **Versión Completa**; 4 tarjetas oscuras con números **verde neón** y footer verde liso con **dirección/PBX** = **Solo HTML y CSS**.
-- **Mira los botones flotantes abajo**: Dos círculos verdes + píldora central de **`Atención, quejas y denuncias`** = **Versión Completa**; píldora negra **`Readabler`** + pestaña central de cookies + píldora verde **`Asistente ESPE`** = **Solo HTML y CSS**.
